@@ -1,4 +1,4 @@
-CodeAlpha Hangman Game Using Python
+task1-hangman.py
 
 Project Description
 
